@@ -1,0 +1,7 @@
+# local プロファイルでは環境変数未指定時も Docker PostgreSQL に接続できる。
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/construction_scm
+    username: scm_user
+    password: local_password
+

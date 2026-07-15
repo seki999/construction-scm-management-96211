@@ -1,0 +1,28 @@
+# IDE / OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# 環境変数と機密情報
+.env
+.env.local
+!.env.example
+
+# Java / Gradle
+backend/.gradle/
+backend/build/
+*.class
+
+# Node.js / Playwright
+node_modules/
+frontend/node_modules/
+frontend/dist/
+test-results/
+playwright-report/
+*.tsbuildinfo
+
+# ログと一時ファイル
+*.log
+*.tmp

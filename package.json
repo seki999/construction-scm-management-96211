@@ -1,0 +1,13 @@
+{
+  "name": "construction-scm-management-96211",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "screenshots": "playwright test --config=e2e/playwright.config.ts",
+    "e2e": "playwright test --config=e2e/playwright.config.ts"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.61.1"
+  }
+}
+
